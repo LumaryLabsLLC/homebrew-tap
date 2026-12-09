@@ -1,11 +1,11 @@
 cask "muxin" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.19.0"
-  sha256 arm:          "6b5f277f0f1b139545018740a3c530d656af4f18afe37d83d104fccaa8199be8",
-         intel:        "6b5f277f0f1b139545018740a3c530d656af4f18afe37d83d104fccaa8199be8",
-         arm64_linux:  "199a9cfe92e013cb63797d9d83411bbf2147340310b62eb4537a641090907039",
-         x86_64_linux: "9f8b391fb43d169e93ef77a5b127c550cb1b4a764bd8747dd7f2657b078ead9b"
+  version "0.20.0"
+  sha256 arm:          "01ef710cdf3293c813a68079f1a53653ff9f5c29cc5fc1148f4b66c7786a5be2",
+         intel:        "01ef710cdf3293c813a68079f1a53653ff9f5c29cc5fc1148f4b66c7786a5be2",
+         arm64_linux:  "7ac6dbab928fe7253bbd8e1e7428c6eb4b12a46672333e8af61a81832e3efd3d",
+         x86_64_linux: "7528067b1b81fb9b8a377e8a77cb66e3ee88d70a8b7851b8cf933eaaeae14b32"
 
   on_macos do
     url "https://github.com/LumaryLabsLLC/muxin/releases/download/v#{version}/Muxin-#{version}-macos.dmg"
