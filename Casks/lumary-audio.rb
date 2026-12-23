@@ -1,6 +1,6 @@
 cask "lumary-audio" do
-  version "1.5.2"
-  sha256 "66dae1711cf4601c082dad0039b60cb423af62331ec6f9a13fdc519bc7c51da2"
+  version "1.5.3"
+  sha256 "e11e3497d867244ea24041e29f8f339eef6a0c86fb24162f97e52d14c08d002e"
 
   url "https://github.com/LumaryLabsLLC/lumaryaudio-releases/releases/download/v#{version}/LumaryAudio-#{version}.dmg"
   name "Lumary Audio"
