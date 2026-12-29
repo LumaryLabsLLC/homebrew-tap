@@ -9,6 +9,7 @@ brew install --cask lumarylabsllc/tap/lumary-cam
 brew install --cask lumarylabsllc/tap/lumary-audio
 brew install --cask lumarylabsllc/tap/hyperkeys
 brew install --cask lumarylabsllc/tap/muxin
+brew install --cask lumarylabsllc/tap/nam-blood
 ```
 
 ## Apps
@@ -19,11 +20,13 @@ brew install --cask lumarylabsllc/tap/muxin
 | `lumary-audio` | [Lumary Audio](https://github.com/LumaryLabsLLC/lumaryaudio-releases) | Real-time voice processor, virtual microphone and tape recorder with timecode |
 | `hyperkeys` | [HyperKeys](https://github.com/LumaryLabsLLC/hyperkeysapp) | Turn Caps Lock into a Hyper key for app, window and menu shortcuts |
 | `muxin` | [Muxin](https://muxin.dev) | All your machines in one app, for you and your AI agents (macOS and Linux) |
+| `nam-blood` | [NAM Blood](https://github.com/LumaryLabsLLC/namblood) | Amp sim for Neural Amp Modeler captures, with a TONE3000 browser (Apple silicon) |
 
 The Lumary Cam cask is updated automatically by its release pipeline, and
-Muxin's by its release script. Direct
+Muxin's and NAM Blood's by their release scripts. Direct
 downloads are also available from GitHub Releases for
 [Lumary Cam](https://github.com/LumaryLabsLLC/lumarycam-releases/releases),
 [Lumary Audio](https://github.com/LumaryLabsLLC/lumaryaudio-releases/releases),
-[HyperKeys](https://github.com/LumaryLabsLLC/hyperkeysapp/releases) and
-[Muxin](https://github.com/LumaryLabsLLC/muxin/releases).
+[HyperKeys](https://github.com/LumaryLabsLLC/hyperkeysapp/releases),
+[Muxin](https://github.com/LumaryLabsLLC/muxin/releases) and
+[NAM Blood](https://github.com/LumaryLabsLLC/namblood/releases).
