@@ -1,10 +1,10 @@
 cask "nam-blood" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.1"
-  sha256 arm:          "6fd9453056fa6f9a773626422ce328486fc0306743f17c09a4161f0bf1a68f9e",
-         intel:        "6fd9453056fa6f9a773626422ce328486fc0306743f17c09a4161f0bf1a68f9e",
-         x86_64_linux: "c60ae9ecc90deedb4cc66dd183989b98995f1493cd5adf6af77ae5021ed91c95"
+  version "0.1.2"
+  sha256 arm:          "c473a5f2a2ade3aedd47795a35171a991c7002e8fce82b32cab665c93023da76",
+         intel:        "c473a5f2a2ade3aedd47795a35171a991c7002e8fce82b32cab665c93023da76",
+         x86_64_linux: "c34fddf0486cdf7da66998c4610c7ae6f7b5198a3860afe014cc9a9e7b60cc88"
 
   on_macos do
     url "https://github.com/LumaryLabsLLC/namblood/releases/download/v#{version}/NAM-Blood-#{version}-macOS.dmg"
